@@ -1,4 +1,12 @@
-
+// ==UserScript==
+// @name         SabioX7 Mobile
+// @namespace    https://github.com/
+// @version      1.0.0
+// @description  Painel mobile com controles visuais
+// @match        https://example.com/*
+// @run-at       document-end
+// @grant        none
+// ==/UserScript==
 (function () {
   'use strict';
 
